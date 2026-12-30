@@ -1,0 +1,599 @@
+/* ============================================================================
+   SmartPlant Monitor - Enterprise Light Stylesheet (QSS)
+   Phong cách: Sáng cổ điển kiểu phần mềm doanh nghiệp / HMI công nghiệp
+   ============================================================================ */
+
+* {
+    font-family: "Segoe UI", "Arial", sans-serif;
+    color: #1E293B;
+}
+
+QMainWindow, QWidget#centralwidget {
+    background-color: #F2F4F7;
+}
+
+/* ---------- 1. TOP HEADER ---------- */
+QFrame#headerFrame {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #C5CFD9;
+}
+
+QLabel#lblLogoBadge {
+    background-color: #1F6F4A;
+    color: #FFFFFF;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+QLabel#lblAppTitle {
+    color: #0F172A;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+QLabel#lblAppSubtitle {
+    color: #64748B;
+    font-size: 10px;
+}
+
+QFrame#headerDivider {
+    background-color: #CBD5E1;
+}
+
+QLabel#lblPageTitle {
+    color: #0F172A;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* ---------- 2. SIDEBAR TRÁI ---------- */
+QFrame#sidebarFrame {
+    background-color: #E8EDF2;
+    border-right: 1px solid #C5CFD9;
+}
+
+QLabel#lblNavSection {
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 6px 6px 6px;
+    letter-spacing: 0.5px;
+}
+
+QFrame#sidebarFrame QPushButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-left: 3px solid transparent;
+    border-radius: 4px;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    padding: 8px 10px;
+}
+
+QFrame#sidebarFrame QPushButton:hover {
+    background-color: #DCE5EE;
+    color: #0F172A;
+}
+
+QFrame#sidebarFrame QPushButton:checked {
+    background-color: #DFEEE6;
+    border: 1px solid #B7D9C6;
+    border-left: 3px solid #1F6F4A;
+    color: #145334;
+    font-weight: 700;
+}
+
+QFrame#stationInfoFrame {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 4px;
+}
+
+QLabel#lblStationSection {
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 700;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+QLabel#lblSystemRunning {
+    color: #1B7A43;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 6px;
+}
+
+/* ---------- 3. VÙNG NỘI DUNG & CARDS ---------- */
+QFrame#contentAreaFrame {
+    background-color: #F2F4F7;
+}
+
+QFrame#cardSoil, QFrame#cardTemp, QFrame#cardLight, QFrame#cardAirHum,
+QFrame#cardStatAvg, QFrame#cardStatMax, QFrame#cardStatMin, QFrame#cardStatPump,
+QFrame#chartFilterFrame {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 4px;
+}
+
+QFrame#cardSoil {
+    border-top: 3px solid #1F6F4A;
+}
+
+QFrame#cardTemp {
+    border-top: 3px solid #B45309;
+}
+
+QFrame#cardLight {
+    border-top: 3px solid #1D4ED8;
+}
+
+QFrame#cardAirHum {
+    border-top: 3px solid #0E7490;
+}
+
+QLabel#lblSoilTitle, QLabel#lblTempTitle, QLabel#lblLightTitle, QLabel#lblAirHumTitle,
+QLabel#lblStatAvgTitle, QLabel#lblStatMaxTitle, QLabel#lblStatMinTitle, QLabel#lblStatPumpTitle {
+    color: #475569;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+QLabel#lblKpiSoilValue, QLabel#lblKpiTempValue, QLabel#lblKpiLightValue, QLabel#lblKpiAirHumValue {
+    color: #0F172A;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+QLabel#lblKpiSoilRange, QLabel#lblKpiTempRange, QLabel#lblKpiLightRange, QLabel#lblKpiAirHumRange {
+    color: #64748B;
+    font-size: 11px;
+}
+
+/* ---------- 4. GROUPBOX ---------- */
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 4px;
+    margin-top: 10px;
+    padding-top: 10px;
+    font-weight: 700;
+    font-size: 12px;
+    color: #0F172A;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 12px;
+    padding: 0 6px;
+    background-color: #FFFFFF;
+    color: #1E293B;
+}
+
+/* ---------- 5. NHÃN TRẠNG THÁI (BADGES) ---------- */
+QLabel[badge="ok"] {
+    background-color: #DCFCE7;
+    color: #166534;
+    border: 1px solid #86EFAC;
+    border-radius: 3px;
+    padding: 2px 8px;
+}
+
+QLabel[badge="warn"] {
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FCD34D;
+    border-radius: 3px;
+    padding: 2px 8px;
+}
+
+QLabel[badge="danger"] {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    border: 1px solid #FCA5A5;
+    border-radius: 3px;
+    padding: 2px 8px;
+}
+
+QLabel[badge="info"] {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+    border: 1px solid #93C5FD;
+    border-radius: 3px;
+    padding: 2px 8px;
+}
+
+QLabel[badge="muted"] {
+    background-color: #F1F5F9;
+    color: #475569;
+    border: 1px solid #CBD5E1;
+    border-radius: 3px;
+    padding: 2px 8px;
+}
+
+/* ---------- 6. SUB-PANELS & CHART PLACEHOLDERS ---------- */
+QFrame#pumpStatePanel, QFrame#weatherAdvicePanel, QFrame#mlClassifierPanel, QFrame#mlRegressionPanel {
+    background-color: #F8FAFC;
+    border: 1px solid #DCE3EC;
+    border-radius: 4px;
+}
+
+QLabel#lblOverviewChartPlaceholder, QLabel#lblMainChartPlaceholder,
+QLabel#lblWeatherChartPlaceholder, QLabel#lblMlChartPlaceholder {
+    background-color: #F8FAFC;
+    border: 1px dashed #94A3B8;
+    border-radius: 4px;
+    color: #475569;
+    font-size: 12px;
+    padding: 16px;
+}
+
+QLabel#lblHysteresisNote, QLabel#lblExportStatus {
+    color: #475569;
+    background-color: #F8FAFC;
+    border-left: 3px solid #1F6F4A;
+    padding: 6px 10px;
+}
+
+QLabel#lblWxRecTitle, QLabel#lblMlClassTitle, QLabel#lblMlRegTitle {
+    color: #1F6F4A;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* ---------- 7. NÚT BẤM (BUTTONS) ---------- */
+QPushButton {
+    background-color: #FFFFFF;
+    color: #1E293B;
+    border: 1px solid #B8C4D4;
+    border-radius: 4px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #F1F5F9;
+    border-color: #94A3B8;
+}
+
+QPushButton:pressed {
+    background-color: #E2E8F0;
+}
+
+QPushButton:disabled {
+    background-color: #E9EEF3;
+    color: #94A3B8;
+    border-color: #D1D9E2;
+}
+
+/* Nút hành động chính */
+QPushButton#btnPumpOn, QPushButton#btnSaveThresholds, QPushButton#btnSaveSafety,
+QPushButton#btnSaveSettings, QPushButton#btnExportExcel, QPushButton#btnTrainMl,
+QPushButton#btnFetchWeather, QPushButton#btnRefreshChart {
+    background-color: #1F6F4A;
+    color: #FFFFFF;
+    border: 1px solid #185A3B;
+}
+
+QPushButton#btnPumpOn:hover, QPushButton#btnSaveThresholds:hover, QPushButton#btnSaveSafety:hover,
+QPushButton#btnSaveSettings:hover, QPushButton#btnExportExcel:hover, QPushButton#btnTrainMl:hover,
+QPushButton#btnFetchWeather:hover, QPushButton#btnRefreshChart:hover {
+    background-color: #185A3B;
+}
+
+QPushButton#btnPumpOn:disabled {
+    background-color: #D1D9E2;
+    color: #64748B;
+    border-color: #CBD5E1;
+}
+
+QPushButton#btnPumpOff, QPushButton#btnClearOldEvents, QPushButton#btnDeleteSensorRow {
+    background-color: #FFFFFF;
+    color: #B91C1C;
+    border: 1px solid #FCA5A5;
+}
+
+QPushButton#btnPumpOff:hover, QPushButton#btnClearOldEvents:hover, QPushButton#btnDeleteSensorRow:hover {
+    background-color: #FEF2F2;
+}
+
+QPushButton#btnPumpOff:disabled {
+    background-color: #E9EEF3;
+    color: #94A3B8;
+    border-color: #D1D9E2;
+}
+
+QPushButton#btnExportPdf {
+    background-color: #1D4ED8;
+    color: #FFFFFF;
+    border: 1px solid #1E40AF;
+}
+
+QPushButton#btnExportPdf:hover {
+    background-color: #1E40AF;
+}
+
+/* ---------- 8. Ô NHẬP LIỆU ---------- */
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit, QTimeEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #B8C4D4;
+    border-radius: 3px;
+    padding: 4px 8px;
+    min-height: 22px;
+    font-size: 12px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QDateEdit:focus, QTimeEdit:focus {
+    border: 1px solid #1F6F4A;
+}
+
+QComboBox:disabled, QDateEdit:disabled {
+    background-color: #F1F5F9;
+    color: #94A3B8;
+}
+
+/* ---------- 9. SLIDER ---------- */
+QSlider::groove:horizontal {
+    border: 1px solid #CBD5E1;
+    height: 6px;
+    background: #E2E8F0;
+    border-radius: 3px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #1F6F4A;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: #FFFFFF;
+    border: 2px solid #1F6F4A;
+    width: 14px;
+    height: 14px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+
+/* ---------- 10. PROGRESS BAR ---------- */
+QProgressBar {
+    background-color: #E2E8F0;
+    border: 1px solid #CBD5E1;
+    border-radius: 3px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    color: #0F172A;
+}
+
+QProgressBar::chunk {
+    background-color: #1F6F4A;
+    border-radius: 2px;
+}
+
+/* ---------- 11. TAB & BẢNG ---------- */
+QTabWidget::pane {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 4px;
+    top: -1px;
+}
+
+QTabBar::tab {
+    background-color: #E8EDF2;
+    color: #334155;
+    border: 1px solid #CBD5E1;
+    border-bottom: none;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    padding: 7px 16px;
+    margin-right: 4px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+QTabBar::tab:selected {
+    background-color: #FFFFFF;
+    color: #145334;
+    border-top: 2px solid #1F6F4A;
+}
+
+QTableWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #F8FAFC;
+    gridline-color: #E2E8F0;
+    border: 1px solid #CBD5E1;
+    border-radius: 3px;
+    selection-background-color: #DFEEE6;
+    selection-color: #0F172A;
+    font-size: 12px;
+}
+
+QHeaderView::section {
+    background-color: #E8EDF2;
+    color: #1E293B;
+    font-weight: 700;
+    font-size: 11px;
+    border: none;
+    border-right: 1px solid #CBD5E1;
+    border-bottom: 1px solid #CBD5E1;
+    padding: 6px 8px;
+}
+
+/* ---------- 12. FOOTER ---------- */
+QFrame#footerFrame {
+    background-color: #E8EDF2;
+    border-top: 1px solid #C5CFD9;
+}
+
+QFrame#footerFrame QLabel {
+    color: #475569;
+    font-size: 11px;
+}
+
+QLabel#lblStudentInfo {
+    color: #0F172A;
+    font-size: 11px;
+    font-weight: 700;
+}
+/* ---------- 13. MŨI TÊN COMBOBOX / SPINBOX / CHECKBOX (@ASSETS@) ---------- */
+QComboBox {
+    padding-right: 26px;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 24px;
+    border-left: 1px solid #E2E8F0;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    background-color: #F8FAFC;
+}
+
+QComboBox::drop-down:hover {
+    background-color: #E8EDF2;
+}
+
+QComboBox::down-arrow {
+    image: url("@ASSETS@/combo_down.svg");
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox::down-arrow:disabled {
+    image: url("@ASSETS@/combo_down_muted.svg");
+}
+
+QComboBox QAbstractItemView {
+    background-color: #FFFFFF;
+    border: 1px solid #B8C4D4;
+    selection-background-color: #DFEEE6;
+    selection-color: #0F172A;
+    outline: none;
+}
+
+QSpinBox, QDoubleSpinBox, QDateEdit, QTimeEdit {
+    padding-right: 24px;
+}
+
+QSpinBox::up-button, QDoubleSpinBox::up-button,
+QDateEdit::up-button, QTimeEdit::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 20px;
+    border-left: 1px solid #E2E8F0;
+    border-bottom: 1px solid #E2E8F0;
+    border-top-right-radius: 3px;
+    background-color: #F8FAFC;
+}
+
+QSpinBox::down-button, QDoubleSpinBox::down-button,
+QDateEdit::down-button, QTimeEdit::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 20px;
+    border-left: 1px solid #E2E8F0;
+    border-bottom-right-radius: 3px;
+    background-color: #F8FAFC;
+}
+
+QSpinBox::up-button:hover, QDoubleSpinBox::up-button:hover,
+QSpinBox::down-button:hover, QDoubleSpinBox::down-button:hover,
+QDateEdit::up-button:hover, QDateEdit::down-button:hover,
+QTimeEdit::up-button:hover, QTimeEdit::down-button:hover {
+    background-color: #E2E8F0;
+}
+
+QSpinBox::up-arrow, QDoubleSpinBox::up-arrow,
+QDateEdit::up-arrow, QTimeEdit::up-arrow {
+    image: url("@ASSETS@/spin_up.svg");
+    width: 9px;
+    height: 9px;
+}
+
+QSpinBox::up-arrow:disabled, QDoubleSpinBox::up-arrow:disabled,
+QDateEdit::up-arrow:disabled, QTimeEdit::up-arrow:disabled {
+    image: url("@ASSETS@/spin_up_muted.svg");
+}
+
+QSpinBox::down-arrow, QDoubleSpinBox::down-arrow,
+QDateEdit::down-arrow, QTimeEdit::down-arrow {
+    image: url("@ASSETS@/spin_down.svg");
+    width: 9px;
+    height: 9px;
+}
+
+QSpinBox::down-arrow:disabled, QDoubleSpinBox::down-arrow:disabled,
+QDateEdit::down-arrow:disabled, QTimeEdit::down-arrow:disabled {
+    image: url("@ASSETS@/spin_down_muted.svg");
+}
+
+QCheckBox {
+    spacing: 8px;
+    font-size: 12px;
+    color: #1E293B;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #94A3B8;
+    border-radius: 3px;
+    background-color: #FFFFFF;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #1F6F4A;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #1F6F4A;
+    border-color: #185A3B;
+    image: url("@ASSETS@/check_white.svg");
+}
+
+QCheckBox::indicator:disabled {
+    background-color: #E9EEF3;
+    border-color: #CBD5E1;
+}
+
+/* ---------- 14. TRẠNG THÁI PROGRESSBAR & HỘP THOẠI CÂY TRỒNG ---------- */
+QProgressBar[level="ok"]::chunk {
+    background-color: #1F6F4A;
+}
+
+QProgressBar[level="warn"]::chunk {
+    background-color: #D97706;
+}
+
+QProgressBar[level="danger"]::chunk {
+    background-color: #DC2626;
+}
+
+QPushButton#btnDialogPrimary {
+    background-color: #1F6F4A;
+    color: #FFFFFF;
+    border: 1px solid #185A3B;
+}
+
+QPushButton#btnDialogPrimary:hover {
+    background-color: #185A3B;
+}
+
+QPushButton#btnDialogDanger {
+    background-color: #FFFFFF;
+    color: #B91C1C;
+    border: 1px solid #FCA5A5;
+}
+
+QPushButton#btnDialogDanger:hover {
+    background-color: #FEF2F2;
+}
