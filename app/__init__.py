@@ -1,0 +1,5 @@
+"""SmartPlant Monitor — Backend & Controller package."""
+AUTHOR_NAME = "Bùi Ngọc Ái Vân"
+AUTHOR_ID = "24119214"
+AUTHOR_LABEL = f"{AUTHOR_NAME} | MSSV: {AUTHOR_ID}"
+APP_VERSION = "1.0.0"
